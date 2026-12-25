@@ -43,10 +43,7 @@ h1{font-size:clamp(24px,2.75vw,42px);font-weight:700;letter-spacing:-.055em;line
   .splash a,.splash button{cursor:url("assets/cursor-asterisk-link.png") 16 16,pointer}
 }
 .controls{display:flex;align-items:center;gap:12px}.pause-slides{background:transparent;color:inherit;border:1px solid #ffffff90;border-radius:3px;font:inherit;font-size:13px;padding:7px 9px;cursor:pointer}.pause-slides[hidden]{display:none}.pause-slides:focus-visible{outline:2px solid white;outline-offset:3px}
-/* Light pen sits above the photograph and below the text; it never intercepts clicks. */
-.light-ink{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
 .top,.info{position:relative;z-index:1}
-@media(hover:hover) and (pointer:fine){.splash.draw-active{user-select:none;-webkit-user-select:none}}
 </style>
 <link rel="icon" type="image/x-icon" href="/favicon.ico?v=2">
 <link rel="icon" type="image/svg+xml" href="/assets/mg-mark-v2.svg">
@@ -69,7 +66,6 @@ h1{font-size:clamp(24px,2.75vw,42px);font-weight:700;letter-spacing:-.055em;line
 <body>
 <main class="splash">
 <img class="photo" src="assets/splash/ocean-dusk.jpg" alt="" aria-hidden="true">
-<canvas class="light-ink" aria-hidden="true"></canvas>
 <header class="top"><span class="name">Max Grunner.</span><div class="controls"><button hidden class="pause-slides" type="button" aria-label="Pause background slideshow">Pause</button><a class="social" href="https://www.linkedin.com/in/maxgrunner/" target="_blank" rel="noopener noreferrer" aria-label="Max Grunner on LinkedIn"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.67 2 3.5v17c0 .83.69 1.5 1.55 1.5h16.9c.86 0 1.55-.67 1.55-1.5v-17c0-.83-.69-1.5-1.55-1.5zM7.92 19H4.91V9.3h3.01V19zM6.42 7.98a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5zM19 19h-3v-4.72c0-1.13-.02-2.58-1.57-2.58-1.57 0-1.81 1.23-1.81 2.5V19H9.61V9.3h2.89v1.33h.04a3.17 3.17 0 0 1 2.86-1.57c3.06 0 3.6 2.02 3.6 4.64V19z"/></svg></a></div></header>
 <section class="info" aria-label="About Max Grunner">
 <div class="positioning"><h1><span>Strategy.</span><span>Creative Direction.</span><span>Production.</span></h1><p class="credentials"><span class="credential-detail">15 years across brands, content and culture.</span><span class="current">Currently creating at <a href="https://chewy.com/" target="_blank" rel="noopener noreferrer">Chewy</a>.</span></p></div>
@@ -77,6 +73,5 @@ h1{font-size:clamp(24px,2.75vw,42px);font-weight:700;letter-spacing:-.055em;line
 </section>
 </main>
 <script src="splash.js?v=2" defer></script>
-<script src="light-pen.js" defer></script>
 </body>
 </html>
