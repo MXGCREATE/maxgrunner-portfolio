@@ -13,8 +13,56 @@ media_folder: /assets/thumbnails
 public_folder: /assets/thumbnails
 
 collections:
+  - name: splash
+    label: Splash Page
+    description: Edit the current homepage. Preview desktop and mobile before saving.
+    media_folder: /assets/splash
+    public_folder: /assets/splash
+    files:
+      - name: splash_page
+        label: Homepage and backgrounds
+        file: /data/splash.json
+        format: json
+        editor:
+          preview: true
+        fields:
+          - { name: name, label: Name, widget: string }
+          - name: specialties
+            label: Specialty headlines
+            widget: list
+            min: 1
+            max: 3
+            field: { name: line, label: Specialty, widget: string }
+          - { name: experience, label: Experience line, widget: string }
+          - { name: current, label: Current role line, widget: string }
+          - { name: currentLinkText, label: Underlined word or phrase, widget: string, required: false }
+          - { name: currentLinkUrl, label: Underlined text URL (HTTPS), widget: string, required: false }
+          - { name: linkedin, label: LinkedIn URL (HTTPS), widget: string }
+          - name: mode
+            label: Background mode
+            widget: select
+            default: single
+            options:
+              - { label: One photo, value: single }
+              - { label: Slideshow, value: slideshow }
+            hint: One photo displays the first image in the list. Slideshow cycles through all images.
+          - { name: intervalSeconds, label: Slideshow interval (seconds), widget: number, value_type: int, min: 5, max: 30, default: 6 }
+          - name: backgrounds
+            label: Background photos
+            widget: list
+            min: 1
+            allow_reorder: true
+            summary: "{{image}}"
+            hint: Add or upload a photo, then use the preview pane to check its full-screen framing before saving.
+            fields:
+              - { name: image, label: Background photo, widget: image, required: true }
+              - { name: desktopX, label: Desktop horizontal position (%), widget: number, value_type: int, min: 0, max: 100, default: 50 }
+              - { name: desktopY, label: Desktop vertical position (%), widget: number, value_type: int, min: 0, max: 100, default: 29 }
+              - { name: mobileX, label: Mobile horizontal position (%), widget: number, value_type: int, min: 0, max: 100, default: 50 }
+              - { name: mobileY, label: Mobile vertical position (%), widget: number, value_type: int, min: 0, max: 100, default: 50 }
+              - { name: landscapeY, label: Landscape phone vertical position (%), widget: number, value_type: int, min: 0, max: 100, default: 46 }
   - name: work
-    label: Portfolio Videos
+    label: Portfolio Videos (Archive)
     label_singular: Video
     description: Add or edit video details here. Use Arrange Videos for category-specific drag-and-drop ordering.
     file: /data/projects.json
@@ -73,7 +121,7 @@ collections:
         unique: true
         hint: Leave empty for gallery only. Each featured position should be assigned to one video.
   - name: category_order
-    label: Arrange Videos
+    label: Arrange Videos (Archive)
     description: Change the order separately for Commercial, Documentary, and Music & Culture. All Work respects these orders too.
     files:
       - name: gallery
@@ -139,7 +187,7 @@ collections:
                 - field: category_key
                   values: [culture]
   - name: site_copy
-    label: Site Text
+    label: Legacy Site Text (Archive)
     description: Edit homepage headlines, biography, gallery labels and contact copy.
     files:
       - name: homepage

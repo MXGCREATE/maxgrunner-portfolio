@@ -1,0 +1,25 @@
+{
+  "name": "Max Grunner.",
+  "specialties": [
+    "Strategy.",
+    "Creative Direction.",
+    "Production."
+  ],
+  "experience": "15 years across brands, content and culture.",
+  "current": "Currently creating at Chewy.",
+  "linkedin": "https://www.linkedin.com/in/maxgrunner/",
+  "backgrounds": [
+    {
+      "image": "/assets/splash/ocean-dusk.jpg",
+      "desktopX": 50,
+      "desktopY": 29,
+      "mobileX": 50,
+      "mobileY": 50,
+      "landscapeY": 46
+    }
+  ],
+  "mode": "single",
+  "intervalSeconds": 6,
+  "currentLinkText": "Chewy",
+  "currentLinkUrl": "https://chewy.com/"
+}

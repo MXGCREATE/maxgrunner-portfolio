@@ -1,90 +1,72 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#0b0d0f">
-  <meta name="description" content="Max Grunner — creative producer, video director, story person. Selected and collected work across commercial, documentary and culture.">
-  <title>Max Grunner — Creative / Production</title>
-  <link rel="canonical" href="https://maxgrunner.com/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Max Grunner">
-  <meta property="og:url" content="https://maxgrunner.com/">
-  <meta property="og:title" content="Max Grunner — Creative Producer &amp; Video Director">
-  <meta property="og:description" content="Award-winning creative producer and video director. Selected work across commercial, documentary, music and culture.">
-  <meta property="og:image" content="https://maxgrunner.com/assets/about/early-days.webp">
-  <meta property="og:image:secure_url" content="https://maxgrunner.com/assets/about/early-days.webp">
-  <meta property="og:image:type" content="image/webp">
-  <meta property="og:image:width" content="420">
-  <meta property="og:image:height" content="422">
-  <meta property="og:image:alt" content="Max Grunner as a child, seated in a director's chair.">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Max Grunner — Creative Producer &amp; Video Director">
-  <meta name="twitter:description" content="Selected work across commercial, documentary, music and culture.">
-  <meta name="twitter:image" content="https://maxgrunner.com/assets/about/early-days.webp">
-  <meta name="twitter:image:alt" content="Max Grunner as a child, seated in a director's chair.">
-  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
-  <script defer src="./data/projects.js"></script>
-  <script defer src="./app.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Max Grunner — strategy, creative direction and production.">
+<title>Max Grunner | Strategy. Creative Direction. Production.</title>
+<style>
+@font-face{font-family:Gordita;src:url("assets/fonts/Gordita-Regular.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Gordita;src:url("assets/fonts/Gordita-Medium.otf") format("opentype");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:Gordita;src:url("assets/fonts/Gordita-Bold.otf") format("opentype");font-weight:700;font-style:normal;font-display:swap}
+*{box-sizing:border-box}html{color-scheme:dark}body{margin:0;background:#152435;color:#fff;font-family:Gordita,"Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.splash{position:relative;isolation:isolate;overflow:hidden;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;gap:58px;padding:clamp(24px,4.4vw,72px) clamp(24px,6vw,100px) clamp(28px,5.1vw,80px)}
+.photo{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--desktop-x,50%) var(--desktop-y,29%);display:block}
+.splash::before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(9,16,25,.32),transparent 23%,transparent 56%,rgba(6,13,22,.22) 72%,rgba(6,13,22,.66) 100%)}
+.name{font-weight:700;font-size:clamp(23px,2.4vw,35px);letter-spacing:-.06em;line-height:1;text-shadow:0 1px 12px #0004}
+.info{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+.positioning{max-width:min(720px,70%);text-shadow:0 1px 10px #0005}
+h1 span{display:block}
+h1{font-size:clamp(24px,2.75vw,42px);font-weight:700;letter-spacing:-.055em;line-height:1.12;margin:0}
+.credentials{font-size:clamp(15px,1.25vw,18px);font-weight:400;margin:19px 0 0;line-height:1.48;color:#fff}.credential-detail{font-weight:500}
+.current{display:block;margin-top:6px;font-weight:400;color:#f2f2f2}.current a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}.current a:hover{opacity:.8}.current a:focus-visible{outline:2px solid white;outline-offset:3px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px}.social{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;color:#fff;opacity:.86;transition:opacity .2s;text-decoration:none}.social:hover{opacity:1}.social:focus-visible{outline:2px solid white;outline-offset:3px}
+@media(min-aspect-ratio:2/1){.photo{object-position:var(--desktop-x,50%) var(--wide-y,26%)}}
+@media(max-width:700px){.splash{padding:26px 24px 32px;min-height:100svh}.photo{object-position:var(--mobile-x,50%) var(--mobile-y,50%)}.info{align-items:flex-start;flex-direction:column;gap:20px}.positioning{max-width:100%}h1{font-size:31px}.credentials{margin-top:9px}.splash::before{background:linear-gradient(180deg,rgba(9,16,25,.26),transparent 23%,transparent 54%,rgba(6,13,22,.82) 100%)}}
+@media(max-width:700px){
+  .splash{padding-top:max(26px,env(safe-area-inset-top));padding-right:max(24px,env(safe-area-inset-right));padding-bottom:max(54px,calc(env(safe-area-inset-bottom) + 22px));padding-left:max(24px,env(safe-area-inset-left))}
+  h1 span{white-space:normal}.credential-start,.credential-detail{display:block}.credentials{text-wrap:pretty;line-height:1.52}
+}
+@media(max-width:360px),(max-width:700px) and (max-height:650px){
+  .splash{padding-top:max(18px,env(safe-area-inset-top));padding-bottom:max(20px,env(safe-area-inset-bottom));padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right));gap:30px}
+  h1{font-size:clamp(24px,7.6vw,29px);line-height:1.12}
+  .credentials{font-size:14px;line-height:1.43;margin-top:10px}.credential-start,.credential-detail{display:inline}
+}
+@media(max-height:500px) and (orientation:landscape){.splash{padding:18px 26px;gap:18px}.photo{object-position:var(--desktop-x,50%) var(--landscape-y,46%)}.positioning{max-width:38%}h1{font-size:23px}.credentials{font-size:14px;margin-top:9px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.photo-next{opacity:0;transition:opacity .9s ease;z-index:-2}.photo-next.visible,.photo.visible{opacity:1}.photo.retiring{opacity:0;transition:opacity .9s ease}
+@media(prefers-reduced-motion:no-preference){.top,.info{animation:quiet-reveal .55s ease-out both}.info{animation-delay:.09s}@keyframes quiet-reveal{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}}
+.custom-cursor{width:10px;height:10px;border-radius:50%;position:fixed;top:0;left:0;z-index:9999;pointer-events:none;background:#fff;mix-blend-mode:difference;transform:translate(-50%,-50%);opacity:0;transition:width .15s,height .15s;display:none}.custom-cursor.shown{opacity:1;display:block}.custom-cursor.on-link{width:21px;height:21px}.has-cursor,.has-cursor *{cursor:none!important}
+@media(prefers-reduced-motion:reduce){.custom-cursor,.photo{transition:none!important}}
+.controls{display:flex;align-items:center;gap:12px}.pause-slides{background:transparent;color:inherit;border:1px solid #ffffff90;border-radius:3px;font:inherit;font-size:13px;padding:7px 9px;cursor:pointer}.pause-slides[hidden]{display:none}.pause-slides:focus-visible{outline:2px solid white;outline-offset:3px}
+</style>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="canonical" href="https://maxgrunner.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://maxgrunner.com/">
+<meta property="og:title" content="Max Grunner | Strategy. Creative Direction. Production.">
+<meta property="og:description" content="15 years across brands, content and culture. Currently creating at Chewy.">
+<meta property="og:image" content="https://maxgrunner.com/assets/splash/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Max Grunner | Strategy. Creative Direction. Production.">
+<meta name="twitter:description" content="15 years across brands, content and culture. Currently creating at Chewy.">
+<meta name="twitter:image" content="https://maxgrunner.com/assets/splash/share.jpg">
 </head>
 <body>
-  <a class="skip-link" href="#work">Skip to work</a>
-  <div class="site-container">
-  <div class="dark-stage" id="top">
-    <header class="site-header wrap">
-      <a class="brand-mark" href="#top" aria-label="Max Grunner, back to top"><span>MG</span></a>
-      
-      <nav class="primary-nav" aria-label="Main navigation">
-        <a href="#work">Work <sup id="nav-total">22</sup></a>
-        <a href="#about">About</a>
-        <a href="https://www.linkedin.com/in/maxgrunner/" target="_blank" rel="noopener noreferrer">Let's talk <span class="arrow-accent" aria-hidden="true">↗</span></a>
-      </nav>
-    </header>
-    <main id="main">
-      <section class="intro wrap" aria-labelledby="main-title">
-        <div class="intro-topline micro"><span id="hero-eyebrow">STORYTELLING. CREATIVE DIRECTION. PRODUCTION</span></div>
-        <div class="name-lockup"><h1 id="main-title">Max<span>Grunner</span></h1><span class="asterisk" aria-hidden="true">✳</span></div>
-        <div class="intro-blurbs"><p id="hero-subtitle">Award-winning Creative Producer and Video Director</p></div>
-      </section>
-      <section class="feature wrap" aria-label="Featured recent films">
-        <div class="feature-frame" id="feature-frame">
-          <img id="feature-image" class="feature-image" alt="" src="" loading="eager">
-          <div class="feature-vignette"></div>
-          <div class="feature-top"><span class="feature-badge micro" id="feature-badge">IN FOCUS / CHEWY × GET REAL</span></div>
-          <div class="feature-bottom"><div><div class="feature-title" id="feature-title">Get Real: Pool Day</div><div class="feature-subtitle micro" id="feature-subtitle">POOL DAY / DIRECTOR / 2026</div></div><button class="play-film" type="button" id="feature-play" aria-label="Watch featured film"><span class="play-triangle" aria-hidden="true">▶</span><small>PLAY FILM</small></button></div>
-        </div>
-        <div class="feature-controls"><span id="feature-count" class="micro">01 / 03</span><span id="feature-caption" class="feature-controls-caption micro">A FEW RECENT FAVORITES</span><div id="feature-tabs" class="feature-tabs" role="group" aria-label="Select featured film"></div><button type="button" id="feature-next" class="feature-arrow" aria-label="Next featured film">↗</button></div>
-      </section>
-      <section class="client-strip wrap" aria-label="Brands and publishers featured in the portfolio"><span id="logos-caption" class="micro">SOME GOOD<br>COMPANY</span><div class="client-logos" aria-label="Chewy, Bose, American Eagle, UnitedMasters and Elite Daily"><img class="logo-chewy" alt="Chewy" src="https://companieslogo.com/img/orig/CHWY_BIG.D-88c7897e.png?download=true&amp;t=1720244491" width="1000" height="302"><img class="logo-bose" alt="Bose" src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Bose_logo.svg"><img class="logo-eagle" alt="American Eagle" src="https://upload.wikimedia.org/wikipedia/commons/1/18/American_Eagle_Outfitters_wordmark.svg"><img class="logo-masters" alt="UnitedMasters" src="https://upload.wikimedia.org/wikipedia/commons/8/88/UnitedMasters_logo.svg"><img class="logo-elite" alt="Elite Daily" src="https://upload.wikimedia.org/wikipedia/commons/4/45/Elite_Daily_logo.svg"></div></section>
-    </div>
-    <section class="works" id="work" aria-labelledby="work-title">
-      <div class="wrap">
-        <div class="work-kicker micro"><span id="work-kicker-text">01 / THE WORK</span><span id="project-count">22 PROJECTS</span></div>
-        <div class="work-heading"><h2 id="work-title">The <em>work.</em></h2><div class="view-switch" role="group" aria-label="Gallery view"><button type="button" id="grid-toggle" class="view-button active" aria-pressed="true"><span aria-hidden="true">▦</span> Grid</button><button type="button" id="index-toggle" class="view-button" aria-pressed="false"><span aria-hidden="true">☷</span> Index</button></div></div>
-        
-        <div class="filters" role="group" aria-label="Filter by category" id="category-filters"></div>
-        <div id="projects-grid" class="projects-grid" aria-live="polite"></div>
-        <div id="projects-index" class="projects-index" aria-live="polite" hidden></div>
-        
-      </div>
-    </section>
-    <section class="about-panel" id="about" aria-labelledby="about-title"><div class="wrap">
-<div class="about-topline micro"><span id="about-kicker-text">02 / THE PERSON BEHIND THE PICTURE</span></div>
-<div class="about-grid"><div class="about-aside"><figure class="about-portrait"><img src="./assets/about/early-days.webp" alt="Max as a child in a Chicago Bulls shirt, seated in a director’s chair" width="420" height="422" loading="lazy"><figcaption class="micro"><span>EARLY DAYS.</span><span>SAME CURIOSITY.</span></figcaption></figure></div>
-<div class="about-story"><h2 id="about-title">Creative.<br>Storytelling.<br>Production.</h2><div class="about-copy"><p>I’m Max, a Creative Producer and Video Director with 15 years of experience creating branded, documentary, social, and product-focused content.</p><p>Currently, I serve as a Senior Content Director on Chewy's Brand Creative team, where I partner with marketers to bring briefs to life from concept through final delivery. My work spans everything from unscripted, documentary-style storytelling to commercial-style product content.</p><p>Before Chewy, I helped build video and content functions in fast-moving startup and media environments, including UnitedMasters and Elite Daily. That background shaped the way I work today: resourceful, collaborative, hands-on, and focused on making strong creative without unnecessary complexity.</p></div></div></div></div></section>
-    <section class="contact-panel" id="contact"><div class="wrap contact-inner"><span id="contact-kicker-text" class="micro">03 / THE NEXT GOOD THING</span><h2 id="contact-headline">LET'S MAKE<br><em>SOMETHING.</em></h2><div class="contact-action-row"><p id="contact-intro">Interested in collaborating?</p><a href="https://www.linkedin.com/in/maxgrunner/" id="contact-button" class="contact-cta" target="_blank" rel="noopener noreferrer">LET'S TALK ↗</a></div><a href="#top" class="backtop">BACK TO TOP ↗</a></div></section>
-    </main>
-    <footer class="site-footer wrap"><span>© <span id="copyright-year">2026</span> MAX GRUNNER</span><span id="footer-tagline">STORYTELLING. CREATIVE DIRECTION. PRODUCTION</span><a href="#top">TOP ↑</a></footer>
-  </div>
-  <dialog id="screening" class="screening" aria-labelledby="screening-title"><div class="screening-wrap">
-    <div class="screening-header"><span class="micro">MAX GRUNNER / SCREENING ROOM</span><button type="button" id="screening-close" aria-label="Close screening room">Close <span aria-hidden="true">✕</span></button></div>
-    <div class="screening-video"><div id="screening-player"></div></div>
-    <div class="screening-info"><div class="screening-caption"><div class="micro" id="screening-brand"></div><h2 id="screening-title"></h2><p id="screening-description"></p></div><dl class="screening-facts"><div><dt class="micro">ROLE</dt><dd id="screening-role"></dd></div><div><dt class="micro">YEAR</dt><dd id="screening-year"></dd></div></dl></div>
-    <div class="screening-footer"><a target="_blank" rel="noopener noreferrer" id="screening-external">WATCH ON VIMEO ↗</a><div><button type="button" id="screening-prev">← PREVIOUS</button><button type="button" id="screening-next">NEXT FILM →</button></div></div>
-  </div></dialog>
+<main class="splash">
+<img class="photo" src="assets/splash/ocean-dusk.jpg" alt="" aria-hidden="true">
+<header class="top"><span class="name">Max Grunner.</span><div class="controls"><button hidden class="pause-slides" type="button" aria-label="Pause background slideshow">Pause</button><a class="social" href="https://www.linkedin.com/in/maxgrunner/" target="_blank" rel="noopener noreferrer" aria-label="Max Grunner on LinkedIn"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.67 2 3.5v17c0 .83.69 1.5 1.55 1.5h16.9c.86 0 1.55-.67 1.55-1.5v-17c0-.83-.69-1.5-1.55-1.5zM7.92 19H4.91V9.3h3.01V19zM6.42 7.98a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5zM19 19h-3v-4.72c0-1.13-.02-2.58-1.57-2.58-1.57 0-1.81 1.23-1.81 2.5V19H9.61V9.3h2.89v1.33h.04a3.17 3.17 0 0 1 2.86-1.57c3.06 0 3.6 2.02 3.6 4.64V19z"/></svg></a></div></header>
+<section class="info" aria-label="About Max Grunner">
+<div class="positioning"><h1><span>Strategy.</span><span>Creative Direction.</span><span>Production.</span></h1><p class="credentials"><span class="credential-detail">15 years across brands, content and culture.</span><span class="current">Currently creating at <a href="https://chewy.com/" target="_blank" rel="noopener noreferrer">Chewy</a>.</span></p></div>
+
+</section>
+</main>
+<script src="splash.js" defer></script>
 </body>
 </html>

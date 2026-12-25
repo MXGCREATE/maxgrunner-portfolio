@@ -1,3 +1,15 @@
+# MaxGrunner.com — Splash page
+
+The homepage is a static, responsive landing page served by GitHub Pages at https://maxgrunner.com/. No build step or paid hosting is required.
+
+- Edit the launch copy, LinkedIn and current-role links, background photos, framing, and slideshow at https://maxgrunner.com/admin/ under **Splash Page → Homepage and backgrounds**.
+- The Sveltia preview pane displays the selected draft image with the desktop and mobile layouts. For each photo, the positioning fields control the horizontal and vertical crop. Single mode uses the first photo; slideshow cycles through the ordered list and offers a pause control.
+- The settings live in `data/splash.json`; media in `assets/splash/`. The homepage falls back to its initial text and photo if fetching the settings fails. The social share card is `assets/splash/share.jpg`.
+- Use your existing fine-grained GitHub token restricted to this repository. Never commit or share a token. The public dashboard URL requires repository write access for publishing.
+- All legacy project data and CMS collections are retained. The previous portfolio has a rollback branch `archive/portfolio-2026-12-24` at `0a2e36e80e93893837f7cd1cb61d9ced2ca0a06b`. The legacy docs below are kept for reference.
+
+---
+
 # Gordita setup (font files not included)
 
 The four attached desktop OpenType files were verified: Gordita Regular, Medium, Bold, and Black. The V3.1 screenshots were rendered with them, but **font binary files are not redistributed in this download**.
