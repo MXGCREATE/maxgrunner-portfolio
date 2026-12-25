@@ -37,14 +37,18 @@ h1{font-size:clamp(24px,2.75vw,42px);font-weight:700;letter-spacing:-.055em;line
 
 .photo-next{opacity:0;transition:opacity .9s ease;z-index:-2}.photo-next.visible,.photo.visible{opacity:1}.photo.retiring{opacity:0;transition:opacity .9s ease}
 @media(prefers-reduced-motion:no-preference){.top,.info{animation:quiet-reveal .55s ease-out both}.info{animation-delay:.09s}@keyframes quiet-reveal{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}}
-.custom-cursor{width:10px;height:10px;border-radius:50%;position:fixed;top:0;left:0;z-index:9999;pointer-events:none;background:#fff;mix-blend-mode:difference;transform:translate(-50%,-50%);opacity:0;transition:width .15s,height .15s;display:none}.custom-cursor.shown{opacity:1;display:block}.custom-cursor.on-link{width:21px;height:21px}.has-cursor,.has-cursor *{cursor:none!important}
-@media(prefers-reduced-motion:reduce){.custom-cursor,.photo{transition:none!important}}
+/* Native custom cursor: no JavaScript tracking, blending, or lag. */
+@media(hover:hover) and (pointer:fine){
+  .splash{cursor:url("assets/cursor-asterisk-default.png") 16 16,auto}
+  .splash a,.splash button{cursor:url("assets/cursor-asterisk-link.png") 16 16,pointer}
+}
 .controls{display:flex;align-items:center;gap:12px}.pause-slides{background:transparent;color:inherit;border:1px solid #ffffff90;border-radius:3px;font:inherit;font-size:13px;padding:7px 9px;cursor:pointer}.pause-slides[hidden]{display:none}.pause-slides:focus-visible{outline:2px solid white;outline-offset:3px}
 </style>
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
-<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="icon" type="image/x-icon" href="/favicon.ico?v=2">
+<link rel="icon" type="image/svg+xml" href="/assets/mg-mark-v2.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/mg-mark-v2-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/mg-mark-v2-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/mg-mark-v2-touch.png">
 <link rel="canonical" href="https://maxgrunner.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://maxgrunner.com/">
@@ -67,6 +71,6 @@ h1{font-size:clamp(24px,2.75vw,42px);font-weight:700;letter-spacing:-.055em;line
 
 </section>
 </main>
-<script src="splash.js" defer></script>
+<script src="splash.js?v=2" defer></script>
 </body>
 </html>
